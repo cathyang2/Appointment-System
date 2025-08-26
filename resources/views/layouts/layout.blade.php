@@ -6,7 +6,7 @@
     <meta name="description" content="School Registrar Appointment System" >
 
 
-    <link rel="icon" href="{{ asset('img/logo1.png')}}" />
+    <link rel="icon" href="{{ asset('img/clinic-logo.png')}}" />
     <link rel="manifest" href="{{ asset('manifest.webmanifest')}}" />
 
     <title>@yield('title', 'Appointment App')</title>
@@ -28,6 +28,5 @@
 <body>
       @yield('content')
 
-      <src hreg
 </body>
 </html>

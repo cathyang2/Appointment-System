@@ -8,7 +8,7 @@
 <div class="auth-wrapper">
     <div class="login-card">
         <div class="logo-wrapper">
-            <img class="logo" src="{{ asset('img/logo.png') }}" alt="Logo">
+            <img class="logo" src="{{ asset('img/clinic-logo.png') }}" alt="Logo">
         </div>
         <h2 class="login-title">Login</h2>
 
